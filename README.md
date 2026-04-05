@@ -11,10 +11,6 @@ A premium, responsive, and emotional "Birthday Wish" web application built with 
 * **Multi-Step Storytelling:** Guides the user through a "Tease," a "Heartfelt Message," and a "Final Celebration."
 * **Custom Typography:** Integrated with Google Fonts (Dancing Script & Poppins).
 
- 🚀 Live Demo
-
-[Insert your GitHub Pages link here once hosted]
-
  🛠️ Tech Stack
 
 * **HTML5:** Semantic structure.
