@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Someone Special ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="stars-container" id="stars"></div>
+
+    <div class="main-wrapper">
+        <div id="step1" class="glass-card active">
+            <div class="floating-icon">🎁</div>
+            <h1 class="title">Wait... Stop!</h1>
+            <p>I have something I've been meaning to tell you. It's a bit personal.</p>
+            <button class="glow-btn" onclick="nextStep(2)">What is it? ✨</button>
+        </div>
+
+        <div id="step2" class="glass-card">
+            <div class="scroll-area">
+                <h2 class="handwritten">To my Friend 💕</h2>
+                <p>You know, life is just a series of random moments until you meet someone who makes those moments mean something. You are that person for me.</p>
+                <p>Thank you for being the person I can share all my secrets without thinking that u would be judging me .Thank You for listening all my lame jokes .May Allah gives you whatever you want.💝 </p>
+                <p class="handwritten" style="font-size: 1.5rem;">Happy Birthday, Sweetiee 🥰</p>
+            </div>
+            <div class="question-box">
+                <p>Did this make you smile? 🥺</p>
+                <div class="btn-group">
+                    <button class="glow-btn small" onclick="nextStep(3)">Yes, A Lot! ❤️</button>
+                    <button id="noBtn" class="glow-btn small secondary">No. 😤</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="step3" class="glass-card">
+            <div class="confetti-rain">🎊</div>
+            <h1 class="title">i knew it..!</h1>
+            <p>Your smile is literally the best gift I could get today. Now go and have the most amazing birthday ever!</p>
+            <button class="glow-btn" onclick="location.reload()">Replay the Magic 🪄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
